@@ -12,6 +12,7 @@ from datetime import date, datetime, timezone
 USER = "hoangmaituanhiep"
 BIRTHDAY = date(2007, 3, 19)
 JOINED_YEAR = 2022  
+W = 56  
 
 ART = r"""                                                                                    
                    ---------------                 
